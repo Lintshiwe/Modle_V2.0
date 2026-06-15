@@ -2,7 +2,9 @@
 
 Repository name: `Modle_V2.0`
 
-Hugging Face model repo: pending deployment
+GitHub repo: https://github.com/Lintshiwe/Modle_V2.0
+
+Hugging Face model repo: https://huggingface.co/lintshiwe/Modle_V2.0
 
 Place Ultralytics YOLO segmentation `.pt` weights here.
 
